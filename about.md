@@ -1,3 +1,3 @@
 # personal information
 I am a student.
-This is a spelltester.
+This is a spell tester.
