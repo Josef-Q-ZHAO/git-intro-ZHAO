@@ -14,4 +14,4 @@ hoep it will work well
 
 Try to deploy a GitHub page
 #personal information
-You will fine personal information[here](about.md).
+You will find my personal information[here](about.md).
