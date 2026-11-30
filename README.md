@@ -12,4 +12,4 @@ changed by zhao (blah blah blah)
 I can cloned the repository
 hoep it will work well
 
-I'm changing the footer part of the foreign project!
+Try to deploy a GitHub page
