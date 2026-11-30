@@ -1,3 +1,3 @@
 # personal information
 I am a student.
-stet this si a spleltest
+test This is a spelltest.
